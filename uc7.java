@@ -1,4 +1,4 @@
-class uc7 {
+class CharacterPattern {
 
     private char character;
     private String[] pattern;
